@@ -1,0 +1,48 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="78" y1="54" x2="876" y2="592" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0C1220"/>
+      <stop offset="0.55" stop-color="#04060B"/>
+      <stop offset="1" stop-color="#110B1D"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="120" y1="114" x2="840" y2="516" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00F2FF" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#FF4FD8" stop-opacity="0.92"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(486 318) rotate(90) scale(250 390)">
+      <stop stop-color="#00F2FF" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#00F2FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="640" rx="34" fill="url(#bg)"/>
+  <rect x="36" y="36" width="888" height="568" rx="28" fill="#08111F" fill-opacity="0.92" stroke="url(#glow)" stroke-opacity="0.26"/>
+  <path d="M112 182H848" stroke="#00F2FF" stroke-opacity="0.14"/>
+  <path d="M112 276H848" stroke="#FF4FD8" stroke-opacity="0.10"/>
+  <path d="M112 370H848" stroke="#00F2FF" stroke-opacity="0.10"/>
+  <path d="M112 464H848" stroke="#FF4FD8" stroke-opacity="0.10"/>
+  <circle cx="158" cy="156" r="18" fill="#00F2FF" fill-opacity="0.12" stroke="#00F2FF" stroke-opacity="0.42"/>
+  <circle cx="800" cy="156" r="18" fill="#FF4FD8" fill-opacity="0.10" stroke="#FF4FD8" stroke-opacity="0.40"/>
+  <rect x="110" y="92" width="300" height="56" rx="16" fill="#0A101A" fill-opacity="0.94" stroke="#00F2FF" stroke-opacity="0.26"/>
+  <circle cx="138" cy="120" r="8" fill="#00F2FF"/>
+  <text x="158" y="127" fill="#00F2FF" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">MITSUBISHI ECU</text>
+  <text x="650" y="127" fill="#8A97B6" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.5">STANDBY</text>
+  <ellipse cx="548" cy="420" rx="250" ry="128" fill="url(#halo)"/>
+  <path d="M625 204H731L762 238V392H584L550 352V244L625 204Z" fill="#101B33" stroke="#7A95C8" stroke-opacity="0.28"/>
+  <path d="M316 252H616L662 288V426H294L270 396V296L316 252Z" fill="#07101C" stroke="#00F2FF" stroke-opacity="0.12"/>
+  <path d="M320 310H630" stroke="#00F2FF" stroke-opacity="0.16"/>
+  <path d="M320 344H630" stroke="#FF4FD8" stroke-opacity="0.12"/>
+  <path d="M320 378H630" stroke="#00F2FF" stroke-opacity="0.16"/>
+  <text x="346" y="372" fill="#EAF1FF" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="3">IMMO OFF</text>
+  <text x="348" y="405" fill="#8A97B6" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="2">RECIPE FILE WORKFLOW</text>
+  <path d="M178 506C212 468 282 442 380 430C460 420 542 420 622 436C704 452 760 478 794 516" stroke="url(#glow)" stroke-width="4" stroke-linecap="round" stroke-opacity="0.64"/>
+  <path d="M218 510C244 488 286 468 336 454" stroke="#00F2FF" stroke-width="2" stroke-linecap="round" stroke-opacity="0.42"/>
+  <path d="M664 246L738 246" stroke="#00F2FF" stroke-width="3" stroke-linecap="round" stroke-opacity="0.58"/>
+  <path d="M664 270L706 270" stroke="#FF4FD8" stroke-width="3" stroke-linecap="round" stroke-opacity="0.48"/>
+  <circle cx="688" cy="344" r="34" fill="#00F2FF" fill-opacity="0.08" stroke="#00F2FF" stroke-opacity="0.26"/>
+  <path d="M688 323L697 340H679L688 323Z" fill="#00F2FF" fill-opacity="0.9"/>
+  <path d="M688 346L688 360" stroke="#00F2FF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="706" cy="362" r="8" fill="#FF4FD8" fill-opacity="0.9"/>
+  <path d="M184 196H254" stroke="#00F2FF" stroke-opacity="0.22" stroke-width="4" stroke-linecap="round"/>
+  <path d="M260 196H304" stroke="#FF4FD8" stroke-opacity="0.22" stroke-width="4" stroke-linecap="round"/>
+  <path d="M790 194H832" stroke="#00F2FF" stroke-opacity="0.22" stroke-width="4" stroke-linecap="round"/>
+</svg>
